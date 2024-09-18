@@ -19,6 +19,8 @@
 # Set the given parameters to obtain the specified policies through
 # value iteration.
 
+import utils.transport
+import utils.session
 def question2():
     answerDiscount = 0.9
     answerNoise = 0
